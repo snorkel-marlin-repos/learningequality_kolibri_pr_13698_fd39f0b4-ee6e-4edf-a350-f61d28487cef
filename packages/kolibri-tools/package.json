@@ -62,7 +62,7 @@
     "query-ast": "^1.0.5",
     "readline-sync": "^1.4.9",
     "recast": "^0.23.11",
-    "rewire": "^6.0.0",
+    "rewire": "^9.0.1",
     "rtlcss": "4.3.0",
     "sass-loader": "16.0.5",
     "semver": "^7.7.2",
